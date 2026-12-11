@@ -1,0 +1,5 @@
+Python is a popular programming language.
+Python is used for artificial intelligence and data science.
+Learning Python requires practice and patience.
+Programming helps us solve real world problems.
+Python makes programming easier and more interesting.
