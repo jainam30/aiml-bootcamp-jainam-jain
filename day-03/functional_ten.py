@@ -1,9 +1,6 @@
-
-
 from functools import reduce
-from itertools import chain, accumulate
+from itertools import accumulate, chain
 from operator import mul
-
 
 # 1. Squares of only odd numbers
 nums = [1, 2, 3, 4, 5]
@@ -92,7 +89,7 @@ print("5. Functional:", result)
 products = [
     {"name": "Laptop", "price": 50000},
     {"name": "Mouse", "price": 1000},
-    {"name": "Keyboard", "price": 2000}
+    {"name": "Keyboard", "price": 2000},
 ]
 
 # Loop version

@@ -9,5 +9,5 @@ repos:
     rev: v0.17.7
     hooks:
       - id: ruff
-        args: [--fix]
+        args: [--fix, --ignore=C417]
         types: [python]

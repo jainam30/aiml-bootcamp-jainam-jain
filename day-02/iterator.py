@@ -5,7 +5,7 @@ it = iter(numbers)
 print(next(it))
 print(next(it))
 print(next(it))
-print(next(it)) # Stop Iteration
+print(next(it))  # Stop Iteration
 
 it = iter([1, 2, 3])
 
