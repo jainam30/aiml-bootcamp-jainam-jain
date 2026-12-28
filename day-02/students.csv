@@ -1,15 +1,4 @@
-import csv
-
-with open("students.csv", "w", newline="") as file:
-    writer = csv.writer(file)
-
-    writer.writerow(["Name", "Age", "Marks"])
-    writer.writerow(["Rahul", 21, 85])
-    writer.writerow(["Priya", 22, 90])
-    writer.writerow(["Amit", 20, 78])
-    
-with open("students.csv", "r") as file:
-    reader = csv.reader(file)
-
-    for row in reader:
-        print(row)
+Name,Age,Marks
+Rahul,21,85
+Priya,22,90
+Amit,20,78
